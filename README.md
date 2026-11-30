@@ -79,12 +79,19 @@ I am actively applying AI in mobile and platform contexts—turning LLM capabili
   </tr>
 </table>
 
+### In production
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="https://lh3.googleusercontent.com/T-9bPbjLYZT9gt3G8JKWeKGmwZN7umlfvZf1G7reG2J9TgrZ17_tsIQFMiqyRC0rcQiTBxXtmY-eezJgwLJgHps" width="68" alt="VaaniVerse4U app icon" /><br/><b>VaaniVerse4U</b><br/><sub>Education · in production</sub></td>
+  </tr>
+</table>
+
 ### In development & coming next
 
 <table>
   <tr>
     <td align="center" width="25%"><img src="https://lh3.googleusercontent.com/W-LUyxWelZbE4DOTAIwPTR9sCHSCoCgDYwMkIB_a_rq113kGlolVUZENG_2DXwE7VB4H8cAL9sl-zD9tJS1A7l8" width="68" alt="Car Lokket app icon" /><br/><b>Car Lokket</b><br/><sub>Mobility · closed testing</sub></td>
-    <td align="center" width="25%"><img src="https://lh3.googleusercontent.com/T-9bPbjLYZT9gt3G8JKWeKGmwZN7umlfvZf1G7reG2J9TgrZ17_tsIQFMiqyRC0rcQiTBxXtmY-eezJgwLJgHps" width="68" alt="VaaniVerse4U app icon" /><br/><b>VaaniVerse4U</b><br/><sub>Education · closed testing</sub></td>
     <td align="center" width="25%"><img src="https://github.com/myofficework000/myofficework000/raw/refs/heads/main/assets/serviceconnect-concept.png" width="68" alt="ServiceConnect concept icon" /><br/><b>ServiceConnect</b><br/><sub>Services · planning phase</sub></td>
     <td align="center" width="25%"><img src="https://lh3.googleusercontent.com/IziUmKxtgm1qSVC75IMfS2awHXJnFDgG-7VAzk9hBTyhV3eleWHNYxIKCPt0_XsON2k" width="68" alt="WatAVent app icon" /><br/><b>WatAVent</b><br/><sub>Concept · planning phase</sub></td>
   </tr>
